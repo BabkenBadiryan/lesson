@@ -1,0 +1,41 @@
+.bigUp {
+    height: 900px;
+    background: url("../Hosty2024/all/header.png");
+    background-attachment: fixed;
+    background-size: 100% 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .box {
+        width: 1500px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        gap: 55px;
+
+        h3 {
+            font-size: 60px;
+            width: 1050px;
+            font-weight: 350;
+            line-height: 75px;
+        }
+
+        p {
+            line-height: 50px;
+            font-size: 25px;
+            width: 700px;
+        }
+        
+        button {
+            background: #FC8212;
+            color: white;
+            padding: 12px 70px;
+            border-radius: 5px;
+            font-size: 23px;
+        }
+    }
+}
+
+

@@ -1,0 +1,51 @@
+.purple {
+    background: #BCC4EE;
+    padding: 75px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .box {
+        width: 1500px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 75px;
+
+        h3 {
+            font-size: 45px;
+            font-weight: bold;
+        }
+
+        .info {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 25px;
+            
+            .mini {
+                padding: 25px;
+                background: white;
+                border-radius: 15px;
+                display: flex;
+                flex-direction: column;
+                gap: 15px;
+                align-items: flex-start;
+
+                p {
+                    font-weight: bold;
+                    font-size: 20px;
+                }
+
+                span {
+                    line-height: 30px;
+                    width: 275px;
+                }
+            }
+        }
+    }
+}
+
+
